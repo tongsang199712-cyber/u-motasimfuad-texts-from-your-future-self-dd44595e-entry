@@ -1,0 +1,3 @@
+Build task: make.fun bounty u-motasimfuad-texts-from-your-future-self-dd44595e — "Texts From Your Future Self".
+
+Brief: write a single text message, under 200 characters, that your future self sends back to you. Funny by itself, no setup and no context, just the message as it would arrive. The entry program (main.ts, Node 22) writes exactly that line, with no trailing newline, to /output/entry.txt and verifies it reads back as 1–200 characters.
